@@ -1,0 +1,87 @@
+<html>
+<head>
+<title>Voter eligibility checker</title>
+<STYLE>
+
+body
+{
+font-family:Arial,sars-serif;
+padding:20px;
+}
+
+table
+{
+border-collapse:collapse;
+width:50%;
+margin-top:20px;
+}
+
+th,td
+{ 
+border:1px solid #333;
+padding:10px;
+text-align:center;
+}
+th
+{
+background-color:pink;
+}
+</style>
+</head>
+
+<body>
+<h1>voter eligibility checker</h1>
+<button onclick="checkvoter()">Chech Eligibility</button>
+<div id="result"></div>
+<script>
+ function checkvoter()
+{
+const name=prompt("Enter your name");
+const age=prompt("Enter your age");
+
+if(name===null||age===null||name.trim()===""||isNaN(age))
+{
+alert('invalid input,please try again.');
+return;
+}
+
+const ageNum=parseInt(age);
+const eligibility=ageNum>=18 ? "Eligibility to vote" : "Not Eligible to vote";
+
+const tableHTML=
+`<table>
+<tr>
+<th>Name</th>
+<th>Age</th>
+<th>Eligibility</th>
+</tr>
+
+<tr>
+<td>${name}</td>
+<td>${ageNum}</td>
+<td>${eligibility}</td>
+</tr>
+</table>`
+;
+document.getElementById("result").innerHTML=tableHTML;
+}
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

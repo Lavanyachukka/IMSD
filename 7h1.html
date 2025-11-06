@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>user define object</title>
+    </head>
+    <body>
+        <h2>user-define object in javascript</h2>
+        <p id="output"></p>
+        <script>
+            //constructor function to define a user-defined object
+            function student(name,age,marks)
+            {
+              //properties
+              this.name=name;
+              this.age=age;
+              this.marks=marks;
+              //methods
+              this.displayDetails=function()
+              {
+                return "Name: " + this.name + ",Age: " + this.age + ",Marks: " + this.marks;
+              };
+              //Accessor(Getter)
+              this.getGrade=function()
+              {
+                if(this.marks>=90) return "A";
+                else if(this.marks>=75) return"B";
+                else if(this.marks>=50) return"C";
+                else return "Fail";
+              };
+              //Accessor (setter)
+              this.setMarks=function(newMarks)
+              {
+                this.marks=newMarks;
+              };
+            }
+            //create an object using the constructor
+            let student1=new student("ram",11,78);
+            //use setter to update marks
+            student1.setMarks(78);
+            //Display details and grade
+            document.getElementById("output").innerHTML=student1.displayDetails() + "<br>" +
+            "Grade: " + stuent1.getGrade(); 
+        </script>
+    </body>
+</html>

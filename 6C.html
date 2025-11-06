@@ -1,0 +1,80 @@
+<html>
+<head>
+<title>javascript input methos</title>
+<style>
+body { font-family:Arial,sans-serif; padding:20px }
+input,button { margin:10px 0;display:block;}
+#output { margin-top:20px;font-weight:bold;}
+</style>
+</head>
+<body>
+<h1>ways to take input in javascript</h1>
+
+<!--1. Text input field-->
+<label>Enter your name:</label>
+<input type="text" id="nameinput">
+<button onclick="getinputfromField()">submit name</button>
+
+<!--2.Text prompt box-->
+<button onclick="getinputfromprompt()">Enter age(prompt)</button>
+
+<!--3.Form input-->
+<form onsubmit="getinputfromForm(event)"
+<label>Enter your email:</label>
+<input type="email" id="emailinput">
+<button type="submit">submit email</button>
+</form>
+
+<!--4.Dropdown selection-->
+<label>select your country:</label>
+<select id="countryselect">
+<option value="India">India</option>
+<option value="USA">USA</option>
+<option value="Japan">Japan</option>
+</select>
+<button onclick="getinputfromDropdown()">submit country</button>
+
+<div id="output"> your input will appear here.</div>
+
+<script>
+
+//1.input from text field
+function getinputfromField()
+{
+const name=document.getElementById("nameinput").value;
+document.getElementById("output").innerText="Name: "+name;
+}
+
+//2.input from prompt box
+function getinputfromprompt()
+{
+const age=prompt("please enter your age:");
+document.getElementById("output").innerText="Age: "+age;
+}
+
+//3.input from form
+function getinputfromForm(event)
+{
+event.preventDefault(); //prevent page reload
+const email=document.getElementById("emailinput").value;
+document.getElementById("output").innerText="Email: "+email;
+}
+
+//4.input from dropdown
+function getinputfromDropdown()
+{
+const country=document.getElementById("countryselect").value;
+document.getElementById("output").innerText="Country: "+country
+}
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

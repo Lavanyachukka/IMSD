@@ -1,0 +1,35 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title> Array object properities and methods</title>
+</head>
+<body>
+<h2>Array object example</h2>
+<p id="output"></p>
+<script>
+//creating an array
+let fruits=["apple","banana","mango"];
+
+//Array property: length
+let length=fruits.length;
+
+//Array methods
+fruits.push("orange");          //Adds an element at the end
+fruits.unshift("grapes");       //Adds an element at the beginning
+let last = fruits.pop();        //Removes the last element
+let first = fruits.shift();     //Removes the first element
+let sorted = fruits.sort();     //sorts the element
+let joined = fruits.join(",");  //joins elements as a string
+
+//Display results
+document.getElementById("output").innerHTML =
+"<b>original length:</b> " + length + "<br>" +
+"<b>after push & unshift:<b> grapes,apple,banana,mango,orange<br>" +
+"<b>Removed last:</b> " + last + "<br>" +
+"<b>Removed first:</b> " + first + "<br>" +
+"<b>Removed sorted Array:</b> " + sorted + "<br>" +
+"<b>Removed join as a string:</b> " + joined;
+
+</script>
+</body>
+</html>

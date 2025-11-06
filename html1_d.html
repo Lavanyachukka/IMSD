@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Thumbnail Image Gallery</title>
+    <style>
+    body
+       {
+         font_family:"Arabic";
+         text_align:"center";
+       }
+    .gallery
+      {
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+        margin-top:20px;
+      }
+     .gallery a img
+     {
+       width:100px;
+       height:100px;
+       object-fit:cover;
+       border:2px solid #ccc;
+       border-radius:8px;
+       transition:transform 0.3s;
+      }
+     .gallery a img:hover
+      {
+        transform:scale(1.1);
+        border-color:#666;
+      }
+     </style>
+</head>  
+<body>
+    <h1>MY IMAGE GALLERY</h1>
+    <p>Click on a thumbnail to view the full-sized image</p>
+    
+    <div class="gallery">
+      <a href="C:\Users\LAVANYA\Pictures\lavanya.4.png" target="_blank">
+      <img scr="C:\Users\LAVANYA\Pictures\lavanya.4.png" alt="image 1" height="200" width="200">
+     </a>
+     <a href="C:\Users\LAVANYA\Pictures\1.png" target="_blank">
+      <img scr="C:\Users\LAVANYA\Pictures\1.png" alt="image 2" height="200" width="200">
+     </a>
+     <a href="C:\Users\LAVANYA\Pictures\lavanya.3.png" target="_blank">
+      <img scr="C:\Users\LAVANYA\Pictures\lavanya.3.png" alt="image 3" height="200" width="200">
+     </a>
+     <a href="C:\Users\LAVANYA\Pictures\lavanya.2.png" target="_blank">
+      <img scr="C:\Users\LAVANYA\Pictures\lavanya.2.png" alt="image 4" height="200" width="200">
+     </a>
+     <a href="C:\Users\LAVANYA\Pictures\download.jpg" target="_blank">
+      <img scr="C:\Users\LAVANYA\Pictures\download.jpg" alt="image 5" height="200" width="200">
+     </a>
+    </div>
+</body>
+</html>
+

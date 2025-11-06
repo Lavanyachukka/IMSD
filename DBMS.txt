@@ -1,0 +1,89 @@
+/**
+Create:
+Create table tablename(A1D1,A2D2,....AnDn,
+                       Integrity coonstarint1,
+                       :
+                       Integrity constraintn)
+A-Attribute of schema of the realtion
+D-Domain type of values**/
+
+/*Students(sid:integer,sname:string,age:integer)*/
+create table students
+(
+sid integer,
+sname varchar2(30),
+age integer
+);
+
+describe students
+desc students
+
+courses(cid:string,cname:sting,credits:integer)
+create table courses
+(
+cid varchar2(30),
+cname varchar2(30),
+ccredits integer
+);
+drop table tablename
+drop table courses;//deletes entire table with schema//ora error means oracle error.//ORA-00942: table or view does not exist
+
+alter table tablename
+add columnname datatype
+:
+alter table students
+add phno integer;
+
+alter table tablename
+drop column columnname
+:
+alter table students
+drop column age;
+
+alter table tablename
+modify columnname datatype
+:
+alter table students
+modify sid varchar2(20);
+
+alter table tablename
+rename oldcolumnname to newcolumnname
+:
+alter table students
+rename sid to rollno; (or) rename column sid to rollno;
+
+*Rename command
+rename oldtablename to newtablename
+:
+rename students to student;
+
+Syntax:
+insert into tablename values(val1 , val2 ,.... valn);
+insert into student values('25b21cs042','Asritha',4663566435);
+insert into student(sname,rollno,phno) values('Asritha','25b21cs042',4663566435);
+
+select * from tablename;
+select sname from student;
+
+update tablename
+set columnname=value
+where condition;
+:
+update student
+set sname='asritha ramya'
+where rollno='25b21cs042';
+
+delete from table name
+where condition;
+:
+delete from student
+where rollno='25b21cs054';
+
+truncate table tablename;
+truncate table student;
+
+schema:
+|
+V
+Branch(branch_name , branch_city)
+Account(branch_name,acc
